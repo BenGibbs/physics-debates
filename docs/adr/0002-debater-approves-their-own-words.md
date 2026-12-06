@@ -1,0 +1,3 @@
+# Claude never writes the Debater's own words without approval
+
+A Position, its Position Summary, the wording of a Working Definition and the Debater Profile are the Debater's own words. Claude proposes changes to them and writes them only after the Debater approves. Everything else, including counter-arguments, open questions, resolved points, indexes and Session Logs, Claude updates freely. Letting Claude rewrite everything would make `/wrap` faster, but repeated summarising slowly puts words in the Debater's mouth. Combined with Claude's tendency to agree under pressure, that would leave a vault that records what Claude thinks the Debater believes. The approval step is the point of `/wrap`, not overhead, so keep it when simplifying the skill.
