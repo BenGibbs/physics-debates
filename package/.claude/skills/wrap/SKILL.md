@@ -32,6 +32,7 @@ Only if this Session showed something new about the Debater (e.g. they're now co
 Update the following without asking:
 - **Strongest counter-arguments**: add new ones and update the status of each (`unanswered | answered | conceded`). Unanswered ones stay.
 - **Open questions**: add new ones and remove any that were resolved.
+- **Refuted, not conceded**: add each point the Committee ruled against that the Debater didn't concede, with the date and the reason. If they have since conceded one, move it to Resolved points. If a new argument reopened one, move it to Open questions. Add this section above `## Sessions` if the Topic lacks it.
 - **Resolved points**: record each concession, saying **who** conceded (Debater or Claude), the date, and why.
 - `status` and `related` in the frontmatter, if they changed.
 - `## Sessions`: add a link to the new log.

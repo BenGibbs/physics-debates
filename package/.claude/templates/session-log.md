@@ -13,6 +13,9 @@ date: YYYY-MM-DD
 ## Concessions
 - {{Debater | Claude}} conceded {{what}}, because {{why}}
 
+## Refuted, not conceded
+- {{Point}}, because {{why}}
+
 ## Position change
 {{"None", or the old and new wording as approved}}
 

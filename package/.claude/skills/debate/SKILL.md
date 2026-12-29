@@ -29,7 +29,7 @@ Match the argument against `Topics/_index.md`, allowing for loose wording ("time
 Read the Topic note, every Working Definition it links to, and the most recent Session Log in its `## Sessions` list. Give a recap of three lines at most:
 
 1. Their current Position, briefly.
-2. The most pressing **unanswered** counter-argument.
+2. The most pressing **unanswered** counter-argument or **Refuted, not conceded** point.
 3. The most important open question.
 
 Then invite them to pick up from any of these or raise something new. Done when the recap is given and the floor is theirs.

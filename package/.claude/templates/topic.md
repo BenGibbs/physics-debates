@@ -15,4 +15,7 @@ related: []             # e.g. ["[[Topics/Entropy]]"]
 ## Resolved points
 <!-- - <point>, conceded by Debater | Claude, YYYY-MM-DD, because <reason> -->
 
+## Refuted, not conceded
+<!-- - <point>, YYYY-MM-DD, because <reason> -->
+
 ## Sessions

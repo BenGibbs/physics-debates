@@ -67,5 +67,6 @@ Git Credential Manager (bundled with Git for Windows) will open a browser sign-i
 
 - `/debate <topic>` to start or continue a Topic.
 - Argue as normal. Claude makes one point at a time; say "give me the full picture" to get everything at once.
+- When you make an argument, a committee examines it before Claude answers, so replies take a while. Ask "what did the committee think?" to see its reasoning. Claude concedes only when an independent judge rules for you.
 - `/wrap` (or "let's wrap up") at the end. Claude asks you to approve any change to your Position, then saves everything.
 - Read and browse everything in Obsidian: `Topics/`, `Glossary/` and `Sessions/`.

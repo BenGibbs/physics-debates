@@ -64,6 +64,44 @@ _Avoid_: Meaning, variant
 Claude's standing posture in a Session. It defends mainstream views in proportion to their evidence, concedes only to an argument and never to insistence alone, and labels claims as consensus, contested or speculative.
 _Avoid_: Devil's advocate, neutral mode
 
+**Loaded Term**:
+A word with several serious meanings and no Working Definition yet, where the choice of meaning would change the reply (e.g. "nothing"). Claude settles its meaning with the Debater before arguing.
+_Avoid_: Ambiguous word, buzzword
+
+**Concession**:
+One side's acknowledgement that a specific point, not a whole Topic, has been lost to an argument. Only the Debater can make the Debater's Concessions.
+_Avoid_: Win, defeat, surrender
+
+**Refuted**:
+The status of a point the Debater has lost on the argument but has not conceded.
+_Avoid_: Conceded, disputed, wrong
+
+### The Committee
+
+**Committee**:
+The five roles that examine a substantive argument from the Debater before Claude replies. It works behind the scenes, and the Debater can ask what it thought.
+_Avoid_: Panel, council, subagents
+
+**Reader**:
+The Committee role that works out what the Debater means, independently of Claude's own interpretation and before any other role starts.
+_Avoid_: Interpreter, clarifier
+
+**Advocate**:
+The Committee role that builds the strongest version of the Debater's argument.
+_Avoid_: Supporter, defender
+
+**Opponent**:
+The Committee role that finds the best objection to the Debater's argument.
+_Avoid_: Critic, devil's advocate
+
+**Fact-checker**:
+The Committee role that tests the empirical claims on both sides against sources.
+_Avoid_: Researcher
+
+**Judge**:
+The Committee role that decides whether the Debater's argument defeats the best objection to it, holding both sides to the same standard without knowing whose argument is whose. Claude concedes only when the Judge rules for the Debater, and must concede when it does.
+_Avoid_: Adjudicator, referee
+
 ### One-off
 
 **Import**:
